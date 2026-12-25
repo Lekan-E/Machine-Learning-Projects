@@ -5,7 +5,7 @@ a Random Forest Regressor trained on historical home sales data. Built for a pro
 seller to get an instant, data-driven price estimate.
 
 ## Streamlit App
-Link  - https://lekan-e-bisi-project-ml2l29real-estate-solutionstreamlit-qnluio.streamlit.app/
+Link  - https://ml-coursework-ola.streamlit.app/house-price
 
 ## Project structure
 

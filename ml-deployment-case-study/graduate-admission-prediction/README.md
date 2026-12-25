@@ -4,7 +4,7 @@ Neural network (MLPClassifier) that predicts whether a student is likely to be a
 
 
 ## Streamlit App
-Link  - https://lekan-e-bisi-proj-ml2l212admission-chances-uclastreamlit-rnefyb.streamlit.app/
+Link  - https://ml-coursework-ola.streamlit.app/admission
 
 
 ## Project structure

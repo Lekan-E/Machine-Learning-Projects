@@ -3,7 +3,7 @@
 Unsupervised K-Means clustering model that groups mall customers by annual income and spending score.
 
 ## Streamlit App
-Link  - https://lekan-e-bisi--ml2l211mall-customer-segmentationstreamlit-smstyl.streamlit.app/
+Link  - https://ml-coursework-ola.streamlit.app/segments
 
 ## Project structure
 

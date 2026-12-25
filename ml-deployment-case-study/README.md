@@ -3,6 +3,9 @@
 Four machine learning notebooks from coursework, rebuilt as modular Python pipelines with
 logging and error handling, and served together in one Streamlit app.
 
+## Streamlit App
+Link  - https://ml-coursework-ola.streamlit.app/
+
 ## Projects
 
 | Project | Task | Model | Result |

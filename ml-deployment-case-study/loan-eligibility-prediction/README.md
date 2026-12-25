@@ -4,7 +4,7 @@ Random Forest classifier that predicts whether a loan applicant is eligible for 
 their personal and financial characteristics. (77.5% cross-validated accuracy)
 
 ## Streamlit App
-Link  - https://lekan-e-ml2l210loan-eligibility-model-solutionstreamlit-wxrufw.streamlit.app/
+Link  - https://ml-coursework-ola.streamlit.app/loan
 
 ## Project structure
 

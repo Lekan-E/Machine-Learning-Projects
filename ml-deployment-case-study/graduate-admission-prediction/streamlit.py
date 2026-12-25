@@ -24,7 +24,7 @@ except Exception:
     st.error("The prediction model could not be loaded. Please contact the app administrator.")
     st.stop()
 
-st.title("UCLA Applicant Profile Strength")
+st.title("UCLA Admission Chance Predictor")
 st.write("""
 This app estimates whether an academic profile is strong for UCLA's Master's program, meaning
 an admission chance of 80% or higher in the training data, using a neural network
@@ -33,14 +33,13 @@ an admission chance of 80% or higher in the training data, using a neural networ
 
 with st.form("user_inputs"):
     st.subheader("Applicant Profile")
-    st.caption("GRE and TOEFL results are both required. Limits reflect the data the model learned from.")
 
-    GRE_Score = st.number_input("GRE Score (290-340)", min_value=290, max_value=340, value=310, step=1)
-    TOEFL_Score = st.number_input("TOEFL Score (92-120)", min_value=92, max_value=120, value=100, step=1)
+    GRE_Score = st.number_input("GRE Score (out of 340)", min_value=0, max_value=340, value=310, step=1)
+    TOEFL_Score = st.number_input("TOEFL Score (out of 120)", min_value=0, max_value=120, value=100, step=1)
     University_Rating = st.selectbox("Bachelor's University Rating (out of 5)", options=["1", "2", "3", "4", "5"])
     SOP = st.slider("Statement of Purpose Strength (out of 5)", min_value=1.0, max_value=5.0, value=3.0, step=0.5)
     LOR = st.slider("Letter of Recommendation Strength (out of 5)", min_value=1.0, max_value=5.0, value=3.0, step=0.5)
-    CGPA = st.number_input("Undergraduate CGPA (6.8-10)", min_value=6.8, max_value=10.0, value=8.0, step=0.1)
+    CGPA = st.number_input("Undergraduate CGPA (out of 10)", min_value=0.0, max_value=10.0, value=8.0, step=0.1)
     Research = st.selectbox("Research Experience", options=["Yes", "No"])
 
     submitted = st.form_submit_button("Check Profile Strength")
